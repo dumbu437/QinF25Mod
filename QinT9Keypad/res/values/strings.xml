@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Qin T9 Keypad</string>
+    <string name="ime_name">Qin T9 Keypad</string>
+    <string name="subtype_en">English (T9 keypad)</string>
+    <string name="keytest_name">Key test</string>
+</resources>
